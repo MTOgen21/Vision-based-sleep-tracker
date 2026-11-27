@@ -115,7 +115,7 @@ When the bridge connects (TCP 192.168.50.1:7443), it sends the camera a random 1
 | Camera uptime, µs | 8 |
 | JPEG length | 4 |
 | GCM nonce (8-byte random boot ID + sequence) | 12 |
-| Encrypted JPEG | length |
+| Encrypted JPEG | - |
 | GCM tag | 16 |
 
 Integers are big-endian. The header and the connection's challenge are authenticated, so frames recorded from an earlier connection fail. Within a connection the bridge requires the same boot ID and an increasing sequence.
